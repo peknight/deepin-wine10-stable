@@ -1,3 +1,4 @@
+# Contributer: mzwing <mzwing@mzwing.eu.org>
 # Contributer: peknight <JKpeknight@gmail.com>
 
 pkgname='deepin-wine10-stable'
@@ -10,12 +11,14 @@ url="http://www.deepin.org"
 license=('Proprietary')
 makedepends=('tar')
 source=(
+    #"https://com-store-packages.uniontech.com/appstorev23/pool/appstore/d/deepin-wine10-stable/deepin-wine10-stable_${_pkgver}_amd64.deb"
     "https://nexus.peknight.com/repository/raw-group/v1/https/com-store-packages.uniontech.com/appstorev23/pool/appstore/d/deepin-wine10-stable/deepin-wine10-stable_${_pkgver}_amd64.deb"
 )
 noextract=(
     "deepin-wine10-stable_${_pkgver}_amd64.deb"
 )
 sha256sums=('cd67c24aa2e2dbe7f7a6c1a16aa4ace1ec493ce2843ae1f462847fc15fb7c765')
+#DLAGENTS=("https::/usr/bin/curl -A 'apt' -fLC - --retry 3 --retry-delay 3 -o %o %u")
 depends=(
     alsa-lib                   # libasound2 (>= 1.0.16)
     glibc                       # libc6 (>= 2.38)
